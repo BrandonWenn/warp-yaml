@@ -1,0 +1,10 @@
+{
+  "name": "warp-yaml",
+  "main": "_worker.js",
+  "compatibility_date": "2024-11-06",
+  "workers_dev": true,
+  "keep_vars": true,
+  "kv_namespaces": [{ "binding": "KV", "id": "0b9ffdbf3d3e4a45a6073ff0213da2e2" }],
+  "vars": { "ADMIN_RAW_BASE": "https://raw.githubusercontent.com/CMToolbox/WARP.yaml/main" },
+  "triggers": { "crons": ["17 */6 * * *"] }
+}
